@@ -8,7 +8,7 @@ intelliJPlatform = "2.20.1"
 kotlin = "2.5.0"
 kover = "0.9.11"
 qodana = "2026.3.2"
-jackson = "2.23.0"
+jackson = "2.23.1"
 
 [libraries]
 junit = { group = "junit", name = "junit", version.ref = "junit" }
